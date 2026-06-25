@@ -24,7 +24,7 @@ Vercel will automatically build and publish the latest version from the `main` b
 
 ## Suggested Domain Setup
 
-For `bbtuv.com` and `www.bbtuv.com`, Vercel usually asks for:
+For `222nm.cn` and `www.222nm.cn`, Vercel usually asks for:
 
 - Apex domain: an `A` record pointing to Vercel's IP.
 - `www` subdomain: a `CNAME` record pointing to Vercel.
